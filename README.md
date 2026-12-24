@@ -1,7 +1,7 @@
 
 # Hidradenoma papilliferum 2
 
-Yakından histoloji. Dr Ceren ALDEMİR'e teşekkürler
+
 
 ![Thumbnail](thumbnail.jpg)
 
